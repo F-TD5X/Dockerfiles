@@ -17,7 +17,7 @@ permissions:
 
 env:
   IMAGE_NAME: ghcr.io/f-td5x/caddy
-  CADDY_VERSION: ${{ inputs.caddy_version ||'v2.11.7' }}
+  CADDY_VERSION: ${{ inputs.caddy_version || 'v2.11.9' }}
 
 jobs:
   build:
