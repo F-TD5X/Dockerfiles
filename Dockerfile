@@ -20,6 +20,7 @@ RUN --mount=type=cache,target=/go/pkg/mod \
     --with github.com/sjtug/cerberus@dist \
     --output caddy
 
+
 FROM alpine:latest
 COPY --from=builder /caddy/caddy /usr/bin/caddy
 RUN apk --no-cache add ca-certificates \
